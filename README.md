@@ -17,6 +17,7 @@ A professional, production-ready NestJS boilerplate with PostgreSQL, TypeORM, JW
 - ✅ **Exception Filters** - Global exception handling
 - ✅ **Interceptors** - Response transformation
 - ✅ **Decorators** - Custom decorators (Public, CurrentUser, Roles)
+- ✅ **Swagger/OpenAPI** - Interactive API documentation
 - ✅ **Proper Folder Structure** - Organized and scalable architecture
 
 ## Project Structure
@@ -139,6 +140,28 @@ The application will be available at `http://localhost:3000/api`
 npm run build
 npm run start:prod
 ```
+
+## Swagger API Documentation
+
+After starting the application, access the Swagger UI at:
+
+**http://localhost:3000/api/docs**
+
+### Features:
+- ✅ Interactive API testing interface
+- ✅ JWT Bearer token authentication support
+- ✅ Complete request/response schemas
+- ✅ Try it out functionality for all endpoints
+- ✅ Organized by tags (Auth, Users, Health)
+
+### Using Swagger:
+1. Start the application: `npm run start:dev`
+2. Open browser: `http://localhost:3000/api/docs`
+3. For protected endpoints:
+   - First, use `/api/auth/login` or `/api/auth/register` to get a token
+   - Click "Authorize" button at the top
+   - Enter: `Bearer YOUR_ACCESS_TOKEN`
+   - Now you can test protected endpoints
 
 ## API Endpoints
 
